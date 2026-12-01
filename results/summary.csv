@@ -1,0 +1,13 @@
+rows,outcome,method,us_per_lookup,comparisons_per_lookup,page_visits_per_lookup
+1000,hit,scan,1.3885,476.595,10.415
+1000,hit,index,0.8025,10.995,3.0
+1000,miss,scan,2.459,1000.0,21.0
+1000,miss,index,0.2845,10.975,2.0
+10000,hit,scan,404.183,4901.455,102.595
+10000,hit,index,5.2345,14.48,3.0
+10000,miss,scan,943.543,10000.0,209.0
+10000,miss,index,1.081,14.485,2.0
+100000,hit,scan,11292.5615,52310.95,1090.305
+100000,hit,index,32.052,17.79,3.0
+100000,miss,scan,22297.3375,100000.0,2084.0
+100000,miss,index,13.205,17.785,2.0
